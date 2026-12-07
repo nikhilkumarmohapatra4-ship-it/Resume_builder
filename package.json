@@ -1,0 +1,17 @@
+{
+  "name": "resume-builder-fullstack",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Full-stack Resume Builder Web Application with React, Node.js, real-time live preview, and PDF export",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "start": "npm --prefix server start",
+    "test:api": "node server/test/api.test.js"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
